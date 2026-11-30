@@ -2,11 +2,18 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "flickmuse-movie-explorer-web-app",
   "main": "worker.js",
-  "compatibility_date": "2026-11-18",
+  "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./dist",
-    "binding": "ASSETS",
-    "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "not_found_handling": "single-page-application"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "TMDB_CACHE",
+      "id": "fe0d4424e71a4e4cb803e1935757c706"
+    }
+  ],
+  "secrets": {
+    "required": ["TMDB_API_KEY"]
   }
 }
