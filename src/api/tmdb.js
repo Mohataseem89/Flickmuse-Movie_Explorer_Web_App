@@ -6,7 +6,7 @@ const LIST_CACHE_TIME = 10 * MINUTE;
 const LIST_STALE_TIME = 24 * HOUR;
 
 const MAX_CONCURRENT_REQUESTS = 3;
-const MAX_ATTEMPTS = 3; // first try + 2 retries
+const MAX_ATTEMPTS = 1; // first try + 2 retries
 const MAX_RETRY_WAIT_MS = 8000; // longer Retry-After values are surfaced to the UI instead
 const DEFAULT_RATE_LIMIT_SECONDS = 8;
 const MAX_COOLDOWN_SECONDS = 60;
